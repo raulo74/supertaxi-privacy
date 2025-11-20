@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - SuperTaxi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+        }
+        
+        .app-name {
+            color: #3498db;
+        }
+        
+        .last-updated {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            color: #34495e;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        .highlight {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .important {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .contact-info {
+            background-color: #d4edda;
+            padding: 20px;
+            border-left: 4px solid #28a745;
+            margin: 30px 0;
+            border-radius: 5px;
+        }
+        
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Política de Privacidad de <span class="app-name">SuperTaxi</span></h1>
+        <p class="last-updated"><strong>Última actualización:</strong> 20 de noviembre de 2025</p>
+        
+        <h2>1. Introducción</h2>
+        <p>
+            Esta Política de Privacidad describe cómo <strong>SuperTaxi</strong> (en adelante, "la Aplicación") 
+            recopila, utiliza, almacena y protege la información del usuario. SuperTaxi es una aplicación móvil 
+            diseñada para profesionales del taxi que permite gestionar servicios, jornadas laborales, ingresos 
+            y estadísticas de trabajo de manera local en el dispositivo del usuario.
+        </p>
+        <p>
+            Al utilizar SuperTaxi, usted acepta las prácticas descritas en esta política. Le recomendamos 
+            leer detenidamente este documento para comprender cómo se manejan sus datos.
+        </p>
+
+        <div class="important">
+            <strong>⚠️ Importante:</strong> SuperTaxi es una aplicación completamente local. Sus datos se 
+            almacenan únicamente en su dispositivo y NO son enviados a servidores externos. Usted tiene 
+            control total sobre su información.
+        </div>
+
+        <h2>2. Datos que Recopilamos</h2>
+        
+        <h3>2.1. Datos de Ubicación (GPS)</h3>
+        <p>
+            SuperTaxi recopila y almacena datos de ubicación GPS durante la prestación de servicios de taxi. 
+            Esta es la información más sensible que maneja la aplicación y se detalla exhaustivamente a continuación:
+        </p>
+        
+        <div class="highlight">
+            <h4>¿Qué datos de ubicación recopilamos exactamente?</h4>
+            <ul>
+                <li><strong>Coordenadas GPS en tiempo real:</strong> Latitud y longitud recopiladas durante un servicio activo</li>
+                <li><strong>Punto de inicio del servicio:</strong> Coordenadas GPS del lugar donde comienza el servicio</li>
+                <li><strong>Punto de finalización del servicio:</strong> Coordenadas GPS del lugar donde termina el servicio</li>
+                <li><strong>Ruta completa del trayecto:</strong> Serie de coordenadas GPS que conforman el recorrido del servicio</li>
+                <li><strong>Marcas de tiempo (timestamps):</strong> Fecha y hora exacta de cada punto GPS registrado</li>
+                <li><strong>Precisión del GPS:</strong> Nivel de exactitud de cada coordenada capturada</li>
+            </ul>
+        </div>
+
+        <h3>2.2. Datos de Servicios de Taxi</h3>
+        <ul>
+            <li>Fecha y hora de inicio del servicio</li>
+            <li>Fecha y hora de finalización del servicio</li>
+            <li>Duración total del servicio</li>
+            <li>Distancia recorrida (calculada a partir del GPS)</li>
+            <li>Importe cobrado</li>
+            <li>Tipo de servicio (Mano Alzada, Parada de taxis, etc.)</li>
+            <li>Tipo de pago (Efectivo, Tarjeta, Bizum, etc.)</li>
+            <li>Comisión aplicada (si corresponde)</li>
+            <li>Direcciones de origen y destino (obtenidas mediante geocodificación)</li>
+        </ul>
+
+        <h3>2.3. Datos de Jornadas Laborales</h3>
+        <ul>
+            <li>Fecha de la jornada</li>
+            <li>Hora de inicio de turno</li>
+            <li>Hora de finalización de turno</li>
+            <li>Tiempo total trabajado</li>
+            <li>Pausas realizadas (hora de inicio y fin de cada pausa)</li>
+            <li>Estado de la jornada (activa, pausada, finalizada)</li>
+        </ul>
+
+        <h3>2.4. Datos de Configuración</h3>
+        <ul>
+            <li>Tipos de servicio personalizados</li>
+            <li>Tarifas configuradas por el usuario</li>
+            <li>Preferencias de la aplicación</li>
+            <li>Información de dispositivo (solo para diagnóstico local)</li>
+        </ul>
+
+        <h3>2.5. Datos Estadísticos</h3>
+        <ul>
+            <li>Ingresos diarios, semanales, mensuales y anuales (calculados localmente)</li>
+            <li>Número de servicios realizados</li>
+            <li>Distancias totales recorridas</li>
+            <li>Tiempo total trabajado</li>
+            <li>Promedios y tendencias (todo calculado en el dispositivo)</li>
+        </ul>
+
+        <h2>3. Cómo Recopilamos los Datos</h2>
+        
+        <h3>3.1. Recopilación de Datos de Ubicación</h3>
+        <div class="highlight">
+            <h4>Permisos de Android Utilizados:</h4>
+            <ul>
+                <li><strong>ACCESS_FINE_LOCATION:</strong> Permiso de ubicación precisa para obtener coordenadas GPS exactas</li>
+                <li><strong>ACCESS_COARSE_LOCATION:</strong> Permiso de ubicación aproximada como respaldo</li>
+            </ul>
+            
+            <h4>Cuándo se recopila la ubicación:</h4>
+            <ul>
+                <li><strong>SOLO durante servicios activos:</strong> La ubicación GPS se recopila únicamente cuando el usuario ha iniciado un servicio de taxi mediante el botón "Inicio de Servicio" o "Empezar"</li>
+                <li><strong>NO se recopila en segundo plano:</strong> La app NO rastrea su ubicación cuando no está en uso o cuando no hay un servicio activo</li>
+                <li><strong>Control del usuario:</strong> El usuario debe iniciar explícitamente la jornada y el servicio para que comience la recopilación</li>
+            </ul>
+            
+            <h4>Frecuencia de recopilación:</h4>
+            <ul>
+                <li>Durante un servicio activo, la ubicación GPS se actualiza cada pocos segundos (frecuencia optimizada para equilibrar precisión y consumo de batería)</li>
+                <li>La recopilación se detiene automáticamente al finalizar el servicio</li>
+            </ul>
+            
+            <h4>Proceso técnico:</h4>
+            <ul>
+                <li>La aplicación utiliza los servicios de ubicación de Android (LocationManager/FusedLocationProvider)</li>
+                <li>Los datos GPS se almacenan directamente en la base de datos local SQLite del dispositivo</li>
+                <li>No se realiza ninguna transmisión de coordenadas a servidores externos durante la recopilación</li>
+            </ul>
+        </div>
+
+        <h3>3.2. Recopilación de Otros Datos</h3>
+        <p>
+            Los demás datos (servicios, jornadas, configuración) son introducidos manualmente por el usuario 
+            a través de la interfaz de la aplicación o calculados automáticamente por la app a partir de los 
+            datos GPS y temporales.
+        </p>
+
+        <h2>4. Para Qué Utilizamos los Datos</h2>
+        
+        <h3>4.1. Uso de Datos de Ubicación GPS</h3>
+        <div class="highlight">
+            <h4>Propósitos específicos:</h4>
+            <ul>
+                <li>
+                    <strong>Calcular distancia recorrida:</strong> Las coordenadas GPS se utilizan para calcular 
+                    la distancia exacta del trayecto del servicio mediante algoritmos geográficos (fórmula de Haversine)
+                </li>
+                <li>
+                    <strong>Calcular duración real:</strong> Los timestamps asociados a cada punto GPS permiten 
+                    determinar la duración efectiva del servicio
+                </li>
+                <li>
+                    <strong>Obtener direcciones legibles:</strong> Las coordenadas de inicio y fin se utilizan 
+                    para obtener direcciones de texto legibles mediante servicios de geocodificación inversa 
+                    (Google Maps API y OpenStreetMap). <strong>Importante:</strong> Esta es la única ocasión en 
+                    que las coordenadas se envían temporalmente a servicios externos de terceros para su procesamiento
+                </li>
+                <li>
+                    <strong>Mostrar ruta en mapa:</strong> Las coordenadas GPS se utilizan para visualizar el 
+                    recorrido del servicio en un mapa dentro de la aplicación
+                </li>
+                <li>
+                    <strong>Generar estadísticas:</strong> Los datos GPS agregados se utilizan para calcular 
+                    estadísticas como distancia total recorrida, rutas más frecuentes, etc.
+                </li>
+                <li>
+                    <strong>Registros históricos:</strong> Mantener un historial completo de servicios realizados 
+                    con sus trayectos correspondientes
+                </li>
+            </ul>
+        </div>
+
+        <h3>4.2. Uso de Otros Datos</h3>
+        <ul>
+            <li><strong>Datos de servicios:</strong> Para registrar cada trabajo realizado y calcular ingresos</li>
+            <li><strong>Datos de jornadas:</strong> Para controlar tiempo trabajado, pausas y turnos</li>
+            <li><strong>Datos de configuración:</strong> Para personalizar la experiencia del usuario</li>
+            <li><strong>Datos estadísticos:</strong> Para proporcionar informes de rendimiento y actividad</li>
+        </ul>
+
+        <h2>5. Cómo Almacenamos y Protegemos los Datos</h2>
+        
+        <div class="highlight">
+            <h3>5.1. Almacenamiento Local Exclusivo</h3>
+            <p>
+                <strong>TODOS los datos se almacenan ÚNICAMENTE en su dispositivo.</strong> SuperTaxi utiliza:
+            </p>
+            <ul>
+                <li><strong>Base de datos SQLite local:</strong> Toda la información se guarda en una base de datos 
+                    local protegida por el sistema de seguridad de Android</li>
+                <li><strong>Almacenamiento privado de la app:</strong> Los archivos de datos están en el directorio 
+                    privado de la aplicación (/data/data/com.rueda.supertaxi/) inaccesible para otras aplicaciones</li>
+                <li><strong>Sin servidores externos:</strong> No existen servidores propios donde se almacenen sus datos</li>
+                <li><strong>Sin sincronización en la nube:</strong> La app no sincroniza automáticamente datos a 
+                    servicios en la nube</li>
+            </ul>
+        </div>
+
+        <h3>5.2. Medidas de Seguridad</h3>
+        <ul>
+            <li><strong>Protección del sistema Android:</strong> Los datos están protegidos por el sandbox de seguridad de Android</li>
+            <li><strong>Permisos de aplicación:</strong> Solo SuperTaxi tiene acceso a sus propios datos</li>
+            <li><strong>Sin acceso root necesario:</strong> La aplicación no requiere permisos elevados</li>
+            <li><strong>Cifrado del dispositivo:</strong> Si su dispositivo tiene cifrado activado, los datos de 
+                SuperTaxi también están cifrados</li>
+        </ul>
+
+        <h3>5.3. Sistema de Backup (Opcional)</h3>
+        <p>
+            SuperTaxi ofrece una funcionalidad opcional de backup que permite al usuario:
+        </p>
+        <ul>
+            <li>Exportar sus datos a un archivo JSON</li>
+            <li>Guardar el backup en la ubicación que elija (almacenamiento local, Google Drive, etc.)</li>
+            <li>Importar backups para restaurar datos</li>
+        </ul>
+        <p>
+            <strong>Importante:</strong> El usuario tiene control total sobre cuándo, dónde y si desea crear backups. 
+            Si elige guardar en servicios de nube como Google Drive, los datos estarán sujetos a las políticas de 
+            privacidad de esos servicios.
+        </p>
+
+        <h2>6. Compartir Datos con Terceros</h2>
+        
+        <div class="important">
+            <h3>6.1. NO Compartimos Datos con Terceros</h3>
+            <p>
+                SuperTaxi <strong>NO vende, alquila, comercializa ni comparte</strong> sus datos personales con 
+                terceros para fines publicitarios, comerciales o de cualquier otra naturaleza.
+            </p>
+        </div>
+
+        <h3>6.2. Servicios de Terceros Utilizados</h3>
+        <p>
+            La aplicación utiliza los siguientes servicios de terceros exclusivamente para funcionalidades específicas:
+        </p>
+        
+        <div class="highlight">
+            <h4>Servicios de Geocodificación:</h4>
+            <ul>
+                <li>
+                    <strong>Google Maps Geocoding API:</strong> Se envían coordenadas GPS (latitud, longitud) 
+                    para obtener direcciones de texto legibles. Solo se envían las coordenadas de inicio y fin 
+                    de cada servicio, no la ruta completa. Google procesa estos datos según su propia 
+                    <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidad</a>.
+                </li>
+                <li>
+                    <strong>OpenStreetMap Nominatim:</strong> Como alternativa o respaldo, se pueden enviar 
+                    coordenadas GPS a este servicio gratuito de código abierto para geocodificación. OpenStreetMap 
+                    opera según su <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank">Política de Privacidad</a>.
+                </li>
+            </ul>
+            <p>
+                <strong>Nota importante:</strong> Estos servicios procesan las coordenadas temporalmente para 
+                proporcionar las direcciones, pero SuperTaxi no comparte ninguna otra información personal del 
+                usuario (nombre, teléfono, datos de cuenta, etc.). Solo se envían las coordenadas geográficas 
+                necesarias para la geocodificación.
+            </p>
+        </div>
+
+        <h3>6.3. Sin Publicidad ni Rastreadores</h3>
+        <ul>
+            <li>SuperTaxi NO contiene publicidad</li>
+            <li>NO utiliza rastreadores de analíticas de terceros</li>
+            <li>NO utiliza SDKs de redes publicitarias</li>
+            <li>NO recopila datos para perfiles de usuario</li>
+        </ul>
+
+        <h2>7. Derechos del Usuario</h2>
+        
+        <p>Como usuario de SuperTaxi, usted tiene los siguientes derechos sobre sus datos:</p>
+
+        <h3>7.1. Acceso a los Datos</h3>
+        <ul>
+            <li>Puede ver todos sus datos en cualquier momento dentro de la aplicación</li>
+            <li>Puede exportar todos sus datos mediante la función de backup</li>
+            <li>Los archivos de backup están en formato JSON legible</li>
+        </ul>
+
+        <h3>7.2. Rectificación de Datos</h3>
+        <ul>
+            <li>Puede editar manualmente cualquier servicio, jornada o configuración desde la aplicación</li>
+            <li>Puede modificar tipos de servicio, tarifas y preferencias en cualquier momento</li>
+        </ul>
+
+        <h3>7.3. Eliminación de Datos</h3>
+        <ul>
+            <li><strong>Eliminación selectiva:</strong> Puede eliminar servicios individuales desde el historial</li>
+            <li><strong>Eliminación total desde la app:</strong> Puede limpiar toda la base de datos desde la 
+                configuración de la aplicación</li>
+            <li><strong>Eliminación mediante desinstalación:</strong> Al desinstalar SuperTaxi, Android elimina 
+                automáticamente TODOS los datos de la aplicación del dispositivo</li>
+        </ul>
+
+        <h3>7.4. Portabilidad de Datos</h3>
+        <ul>
+            <li>Puede exportar todos sus datos en formato JSON mediante la función de backup</li>
+            <li>Puede transferir sus datos a otro dispositivo importando el archivo de backup</li>
+            <li>El formato de exportación es estándar y legible</li>
+        </ul>
+
+        <h3>7.5. Control sobre la Recopilación</h3>
+        <ul>
+            <li>Puede revocar los permisos de ubicación desde la configuración de Android en cualquier momento</li>
+            <li>Sin permisos de ubicación, puede seguir usando la app pero sin cálculo automático de distancias</li>
+            <li>Puede iniciar y finalizar servicios a voluntad, controlando cuándo se recopila GPS</li>
+        </ul>
+
+        <h2>8. Retención de Datos</h2>
+        
+        <p>
+            Los datos se conservan indefinidamente en el dispositivo del usuario hasta que:
+        </p>
+        <ul>
+            <li>El usuario los elimine manualmente</li>
+            <li>El usuario desinstale la aplicación</li>
+            <li>El usuario realice un restablecimiento de fábrica del dispositivo</li>
+        </ul>
+        <p>
+            <strong>No existe retención automática en servidores externos</strong> ya que la aplicación no 
+            utiliza almacenamiento en la nube propio.
+        </p>
+
+        <h2>9. Privacidad de Menores</h2>
+        
+        <p>
+            SuperTaxi está diseñada para profesionales del taxi y no está dirigida a menores de 18 años. 
+            No recopilamos intencionalmente información de menores. Si es padre o tutor y descubre que su 
+            hijo ha proporcionado información personal sin su consentimiento, póngase en contacto con nosotros.
+        </p>
+
+        <h2>10. Transferencias Internacionales de Datos</h2>
+        
+        <p>
+            Como todos los datos se almacenan localmente en el dispositivo del usuario, <strong>no se realizan 
+            transferencias internacionales de datos</strong>, excepto cuando:
+        </p>
+        <ul>
+            <li>El usuario utiliza los servicios de geocodificación (Google Maps/OpenStreetMap) que pueden 
+                procesar coordenadas en servidores ubicados en diferentes países</li>
+            <li>El usuario elige guardar backups en servicios de nube de terceros con servidores internacionales</li>
+        </ul>
+
+        <h2>11. Cambios a Esta Política de Privacidad</h2>
+        
+        <p>
+            Nos reservamos el derecho de actualizar esta Política de Privacidad periódicamente para reflejar 
+            cambios en nuestras prácticas, tecnología, requisitos legales y otros factores.
+        </p>
+        <p>
+            Los cambios importantes se notificarán de las siguientes formas:
+        </p>
+        <ul>
+            <li>Actualización de la fecha "Última actualización" en la parte superior de esta política</li>
+            <li>Notificación dentro de la aplicación sobre cambios significativos</li>
+            <li>Actualización en Google Play Store con las notas de la versión</li>
+        </ul>
+        <p>
+            Le recomendamos revisar esta política periódicamente. El uso continuado de la aplicación después 
+            de cambios en la política constituye su aceptación de los mismos.
+        </p>
+
+        <h2>12. Base Legal para el Procesamiento (RGPD)</h2>
+        
+        <p>
+            Para usuarios en la Unión Europea, procesamos datos personales bajo las siguientes bases legales 
+            según el Reglamento General de Protección de Datos (RGPD):
+        </p>
+        <ul>
+            <li><strong>Consentimiento:</strong> Al instalar y usar la aplicación, usted consiente el 
+                procesamiento de sus datos según esta política</li>
+            <li><strong>Interés legítimo:</strong> Procesamos datos para proporcionar y mejorar las 
+                funcionalidades de la aplicación</li>
+            <li><strong>Cumplimiento legal:</strong> En caso de que profesionales del taxi deban mantener 
+                registros por obligaciones fiscales o legales</li>
+        </ul>
+
+        <h2>13. Seguridad de la Información</h2>
+        
+        <p>
+            Aunque implementamos medidas de seguridad razonables, ningún sistema es 100% seguro. Usted 
+            también es responsable de:
+        </p>
+        <ul>
+            <li>Mantener seguro su dispositivo con contraseña/PIN/biometría</li>
+            <li>No compartir su dispositivo con personas no autorizadas</li>
+            <li>Mantener actualizado el sistema operativo Android</li>
+            <li>No instalar aplicaciones de fuentes desconocidas</li>
+            <li>Realizar backups periódicos en ubicaciones seguras</li>
+        </ul>
+
+        <h2>14. Transparencia y Código Abierto</h2>
+        
+        <p>
+            Nos comprometemos con la transparencia. Aunque SuperTaxi no es actualmente de código abierto, 
+            esta política de privacidad detalla exhaustivamente cómo funcionan el acceso y procesamiento 
+            de datos en la aplicación.
+        </p>
+
+        <div class="contact-info">
+            <h2>15. Contacto</h2>
+            <p>
+                Si tiene preguntas, inquietudes o solicitudes relacionadas con esta Política de Privacidad 
+                o el manejo de sus datos personales, puede contactarnos:
+            </p>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:taxicontrol11@gmail.com">taxicontrol11@gmail.com</a></li>
+                <li><strong>Aplicación:</strong> SuperTaxi para Android</li>
+                <li><strong>Desarrollador:</strong> Raúl Rueda</li>
+            </ul>
+            <p>
+                Nos comprometemos a responder a todas las consultas en un plazo razonable y a ayudarle 
+                a ejercer sus derechos sobre sus datos personales.
+            </p>
+        </div>
+
+        <h2>16. Aceptación de Esta Política</h2>
+        
+        <p>
+            Al descargar, instalar o utilizar SuperTaxi, usted reconoce que ha leído, entendido y acepta 
+            estar sujeto a esta Política de Privacidad. Si no está de acuerdo con algún aspecto de esta 
+            política, no debe utilizar la aplicación.
+        </p>
+
+        <div class="footer">
+            <p><strong>SuperTaxi</strong> - Aplicación de Gestión para Profesionales del Taxi</p>
+            <p>Copyright © 2025 Raúl Rueda. Todos los derechos reservados.</p>
+            <p>Esta política de privacidad es efectiva desde el 20 de noviembre de 2025</p>
+        </div>
+    </div>
+</body>
+</html>
+
